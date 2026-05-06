@@ -104,12 +104,11 @@ function App() {
                 Fill out the form below and I'll get back to you directly.
               </p>
 
-              <form action="https://formsubmit.co/ayushshirke123@gmail.com" method="POST">
-                {/* Honey pot and config for formsubmit.co */}
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="text" name="_honey" style={{ display: 'none' }} />
-                <input type="hidden" name="_subject" value="New message from your Portfolio!" />
-                <input type="hidden" name="_template" value="box" />
+              <form action="https://api.web3forms.com/submit" method="POST">
+                {/* Web3Forms Access Key */}
+                <input type="hidden" name="access_key" value="7b1d83ee-e19a-4854-b75e-820d92f44d8c" />
+                <input type="hidden" name="subject" value="New message from your Portfolio!" />
+                <input type="checkbox" name="botcheck" style={{ display: 'none' }} />
                 
                 <div className="form-group">
                   <label htmlFor="name">Name</label>
